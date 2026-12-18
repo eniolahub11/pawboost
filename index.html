@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PawBoost: help rescue pets get adopted and funded</title>
+  <meta name="description" content="Free AI tools for animal rescuers: better adoption listings and sponsorship for the pets who wait longest. Models run in your browser.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" class="brand"><span class="logo">🐾</span> PawBoost</a>
+    <nav>
+      <a href="#/coach">Listing Coach</a>
+      <a href="#/wall">Sponsor a pet</a>
+      <a href="#/shelter">Shelter view</a>
+      <a href="#/how">How it works</a>
+    </nav>
+  </header>
+
+  <div class="demo-banner" role="note">
+    Hackathon demo. All payments here are <strong>simulated</strong>: no real money moves and no card is asked for.
+    Pets on the sponsor wall are synthetic examples.
+  </div>
+
+  <main id="view" tabindex="-1"></main>
+
+  <footer class="foot">
+    Built for the PetFinder.my "AI Fur Good" hackathon on Kaggle. Not an official PetFinder.my product.
+    Models run on your device; nothing you type is sent to a server.
+  </footer>
+
+  <script src="js/encoder.js"></script>
+  <script src="js/models.js"></script>
+  <script src="js/guard.js"></script>
+  <script src="js/checkout.js"></script>
+  <script src="js/coach.js"></script>
+  <script src="js/wall.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
