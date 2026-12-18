@@ -26,7 +26,7 @@
       <h2>Models</h2>
       <table class="simple"><thead><tr><th>Model</th><th>Trained on</th><th>Held-out result</th></tr></thead><tbody>
         <tr><td>Adoption wait (ordinal regression on listing details, description words, breed, state, colour and the cover photo)</td><td>PetFinder.my Adoption Prediction, 14,993 listings</td>
-          <td>Quadratic weighted kappa ${m(a, "qwk", (x) => x.toFixed(3))} ; long-wait ROC AUC ${m(a, "auc_long_wait", (x) => x.toFixed(3))} (listing facts and words only ${m(a, "qwk_v1", (x) => x.toFixed(3))}; LightGBM ${m(a, "qwk_lightgbm", (x) => x.toFixed(3))})</td></tr>
+          <td>Quadratic weighted kappa ${m(a, "qwk", (x) => x.toFixed(3))}; long-wait ROC AUC ${m(a, "auc_long_wait", (x) => x.toFixed(3))} (listing facts and words only ${m(a, "qwk_v1", (x) => x.toFixed(3))}; LightGBM ${m(a, "qwk_lightgbm", (x) => x.toFixed(3))})</td></tr>
         <tr><td>Photo appeal (pretrained image encoder, ${p && p.encoder ? window.pawEsc(p.encoder.repo.split("/").pop()) + ", " + p.encoder.size_mb + " MB, " : ""}plus a ridge head)</td><td>PetFinder.my Pawpularity, 9,912 photos</td>
           <td>RMSE ${m(p, "rmse", (x) => x.toFixed(2))} (predict-the-mean ${m(p, "rmse_baseline", (x) => x.toFixed(2))}); picks the better of two photos ${m(p, "pair_accuracy_gap20", (x) => Math.round(x * 100) + "%")} of the time when their scores differ by 20 or more</td></tr>
         <tr><td>Bot guard (logistic regression on session behaviour)</td><td>Human sessions plus documented synthetic bots</td>
